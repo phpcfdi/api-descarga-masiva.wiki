@@ -4,4 +4,4 @@ Administración del proyecto
 
 Contribuir
 
-* Cómo Contribuir
+* [Como Contribuir](https://github.com/phpcfdi/api-descarga-masiva/wiki/How-to-Contribute)
